@@ -53,7 +53,7 @@ body {
 .card {
     display: flex;
     flex-direction: column;
-    background-color: #f2f1ed;
+    background-color: #bfb27f;
     border-radius: 12px;
     padding: 40px 32px;
     flex: 1;
